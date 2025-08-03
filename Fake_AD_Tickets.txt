@@ -1,0 +1,20 @@
+1. Carlos Mendoza's display name is incorrect. Please update it.
+2. Ana Salas cannot access the Sales shared folder mapped to Z:\.
+3. Timothy James in Dallas is missing access to the office printer.
+4. Grace Lin is locked out and needs her account unlocked.
+5. Beth Yoon left the company. Her account should be disabled and group memberships removed.
+6. Marcus Lee needs VPN access added.
+7. Lila Chang cannot log in to her account.
+8. John Rivera's name appears incorrectly in the directory.
+9. Sara Bennett was transferred to HQ. Update her OU and group accordingly.
+10. Ryan Knox is not receiving company-wide emails.
+11. Erica Stone can see the printer but gets access denied.
+12. Jenny Moore and Lucas Black cannot access shared files in HQ.
+13. Interns need read-only access to the Interns shared folder.
+14. HR manager needs a list of all users in the RemoteStaff OU.
+15. Grace Lin is not receiving company announcements. Check her group membership.
+16. Mason Green has not been added to Active Directory yet.
+17. Printer jobs for the HQ printer are stuck and not processing.
+18. Olivia Ford's password policy is not applying. Investigate.
+19. Several users are reporting slow logins in the morning.
+20. Ellie King cannot access the shared server at \\hq-fileserver.
